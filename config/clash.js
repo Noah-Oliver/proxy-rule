@@ -32,7 +32,7 @@ function setBasicConfig(config) {
       "use-hosts": true,
       "use-system-hosts": true,
       "enhanced-mode": "redir-host",
-      "nameserver": ["119.29.29.29","223.5.5.5"],
+      "nameserver": ["system"],
     },
     "tun": {
       enable: true,
